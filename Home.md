@@ -11,3 +11,5 @@ Welcome CBSDB to the wiki!
 Really anything.
 
 CBSDB to the Welcome wiki!
+
+[[/img/cbsdb_datamodel.png|Data Model]]
