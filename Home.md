@@ -13,3 +13,5 @@ Really anything.
 CBSDB to the Welcome wiki!
 
 [[/img/cbsdb_datamodel.png|Data Model]]
+
+To edit the diagram click [here](https://www.draw.io/?url=https://raw.githubusercontent.com/wiki/debboutr/cbsdb/img/cbsdb_datamodel.png) then save locally, and add, commit, push per usual.
