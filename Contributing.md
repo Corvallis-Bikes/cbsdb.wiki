@@ -1,6 +1,6 @@
 For now this is just a set of notes on how to do certain things necessary to contribute. Hope to make this into a nice guide maybe even including installing py locally and such...
 
-Setup CBSDB Locally:
+# Setup CBSDB Locally:
 * Clone from github
 * Make Virtual Environment (need [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/install.html) make sure python >= 3.6):
   `mkvirtualenv cbsdb`
@@ -13,7 +13,9 @@ fix psycopg issue....
 
 
 
-Setup CBSDB for production (also on your server):
+
+
+# Setup CBSDB for production (also on your server):
 
 Setup docker:
 https://github.com/dwyl/learn-docker
