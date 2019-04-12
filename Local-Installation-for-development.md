@@ -31,9 +31,10 @@ Based on [Django Girls](https://tutorial-extensions.djangogirls.org/en/optional_
 ## Create the database for testing (we will add example data later on) <- I have not made this yet but I think it is a good plan
 ## Also maybe write a script to do all this???????
 
+* Start PostgreSQL if its not running
 * In Cmd on windows or the terminal on mac and linux run: `psql`
   - If psql is asking you for a password, try: 'psql -U <username> -W'
-* You should get something like (which means you are sending commands to PostgreSQL):
+* You should get something like:
   
   ```bash
   $ psql
@@ -44,19 +45,15 @@ Based on [Django Girls](https://tutorial-extensions.djangogirls.org/en/optional_
   
   #
   ```
+  (which means you are sending commands to PostgreSQL)
 
-* Create the Admin user: `CREATE USER cbsdb_admin;` ('cbsdb_admin' is the user name Django will use to access the DB)
+* Create the Admin user: `CREATE USER cbsdb_admin;` 
+
+  ('cbsdb_admin' is the user name Django will use to access the DB)
   - You can change the user name if you change it in the Django setup but **Do Not** use accented letters or whitespace 
-* It should return '# CREATE ROLE'
-
-Now it's time to create a database for your Django project:
-
-# CREATE DATABASE djangogirls OWNER name;
-Remember to replace name with the name you've chosen (e.g. bozena_maria). This creates an empty database that you can now use in your project. If it goes well, you should get CREATE DATABASE response from the console.
-
-Great - that's databases all sorted!
-
-
+  - It should return: 'CREATE ROLE'
+* Create the database: `CREATE DATABASE cbsdb OWNER cbsdb_admin;`
+  - It should return: 'CREATE DATABASE`
 
 ## Get Django App
 
