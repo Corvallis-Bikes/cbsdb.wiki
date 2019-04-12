@@ -60,9 +60,10 @@ Based on [Django Girls](https://tutorial-extensions.djangogirls.org/en/optional_
 * Clone from github
 * Make Virtual Environment (need [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/install.html) make sure python >= 3.6):
   `mkvirtualenv cbsdb`
-* Install prereqs
-  
+   
 * Install Requirements:
   `pip install -r requirements/local.txt`
+  - If has issues with installing psycopg that means the reference to the PostgreSQL in $PATH may have been lost
 
-fix psycopg issue....
+## Run Django!!
+`python manage.py runserver`
