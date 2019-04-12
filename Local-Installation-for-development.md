@@ -65,5 +65,10 @@ Based on [Django Girls](https://tutorial-extensions.djangogirls.org/en/optional_
   `pip install -r requirements/local.txt`
   - If has issues with installing psycopg that means the reference to the PostgreSQL in $PATH may have been lost
 
+## Migrate Database
+
+`python manage.py migrate`
+
 ## Run Django!!
+
 `python manage.py runserver`
