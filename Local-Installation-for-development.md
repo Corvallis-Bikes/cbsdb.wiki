@@ -52,8 +52,10 @@ Based on [Django Girls](https://tutorial-extensions.djangogirls.org/en/optional_
   ('cbsdb_admin' is the user name Django will use to access the DB)
   - You can change the user name if you change it in the Django setup but **Do Not** use accented letters or whitespace 
   - It should return: 'CREATE ROLE'
+  - to confirm creation run `\d`
 * Create the database: `CREATE DATABASE cbsdb OWNER cbsdb_admin;`
   - It should return: 'CREATE DATABASE`
+  - to confirm creation run `\l`
 
 ## Get Django App
 
